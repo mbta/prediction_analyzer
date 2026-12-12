@@ -1,5 +1,5 @@
 # First, get the elixir dependencies within an elixir container
-FROM hexpm/elixir:1.20.5-erlang-29.1.2-alpine-3.24.2 AS elixir-builder
+FROM hexpm/elixir:1.20.5-erlang-29.1.2-alpine-3.24.4 AS elixir-builder
 
 ENV LANG="C.UTF-8" MIX_ENV=prod
 
