@@ -52,7 +52,7 @@ defmodule PredictionAnalyzer.Mixfile do
       {:plug_cowboy, "~> 2.1"},
       {:plug, "~> 1.10"},
       {:postgrex, ">= 0.0.0"},
-      {:timex, "~> 3.7"},
+      {:timex, "~> 4.0"},
       {:sentry, "~> 14.0"},
       {:csv, "~> 3.0"},
       # provides :ssl_verify_hostname module, used by PredictionAnalyzer.Repo
